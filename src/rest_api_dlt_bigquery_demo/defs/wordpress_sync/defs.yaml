@@ -1,0 +1,28 @@
+type: rest_api_dlt_bigquery_demo.components.word_press_component.WordPressComponent
+
+attributes:
+  # Demo mode - set to false for production
+  demo_mode: true
+
+  # SSH configuration (required in production)
+  ssh_host: ""
+  ssh_port: 22
+  ssh_username: ""
+  ssh_key_path: ""
+
+  # MySQL configuration
+  mysql_host: "localhost"
+  mysql_port: 3306
+  mysql_database: "wordpress"
+  mysql_user: "wordpress"
+  mysql_password: ""
+
+  # BigQuery configuration
+  bigquery_project: "my-gcp-project"
+  bigquery_dataset: "wordpress_raw"
+
+  # WordPress tables to sync
+  tables:
+    - "posts"
+    - "users"
+    - "comments"

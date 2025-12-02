@@ -1,0 +1,7 @@
+type: dagster_dbt.DbtProjectComponent
+
+attributes:
+  project:
+    project_dir: /Users/christian/code/demo-gen/shared-demos/rest-api-dlt-bigquery-demo/analytics_dbt
+    profiles_dir: /Users/christian/code/demo-gen/shared-demos/rest-api-dlt-bigquery-demo/analytics_dbt
+    target: dev

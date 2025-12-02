@@ -1,0 +1,22 @@
+type: rest_api_dlt_bigquery_demo.components.emplifi_component.EmplifiComponent
+
+attributes:
+  # Demo mode - set to false for production
+  demo_mode: true
+
+  # API configuration (required in production)
+  api_token: ""
+  api_base_url: "https://api.emplifi.io/v1"
+
+  # BigQuery configuration
+  bigquery_project: "my-gcp-project"
+  bigquery_dataset: "emplifi_raw"
+
+  # Social media profiles to sync
+  profiles:
+    - "profile_123"
+    - "profile_456"
+    - "profile_789"
+
+  # Number of days to sync back from today
+  days_back: 30

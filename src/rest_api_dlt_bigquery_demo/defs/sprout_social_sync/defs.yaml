@@ -1,0 +1,25 @@
+type: rest_api_dlt_bigquery_demo.components.sprout_social_component.SproutSocialComponent
+
+attributes:
+  # Demo mode - set to false for production
+  demo_mode: true
+
+  # API configuration (required in production)
+  api_token: ""
+  api_base_url: "https://api.sproutsocial.com/v1"
+
+  # BigQuery configuration
+  bigquery_project: "my-gcp-project"
+  bigquery_dataset: "sprout_social_raw"
+
+  # Social media platforms to sync
+  platforms:
+    - "facebook"
+    - "instagram"
+    - "youtube"
+    - "twitter"
+
+  # Data levels to sync (profile-level and post-level)
+  levels:
+    - "profile"
+    - "post"

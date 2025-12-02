@@ -1,0 +1,22 @@
+type: rest_api_dlt_bigquery_demo.components.sailthru_s3_component.SailthruS3Component
+
+attributes:
+  # Demo mode - set to false for production
+  demo_mode: true
+
+  # S3 configuration (required in production)
+  s3_bucket: "sailthru-data-bucket"
+  s3_folder_prefix: "sailthru/exports"
+  aws_access_key_id: ""
+  aws_secret_access_key: ""
+
+  # BigQuery configuration
+  bigquery_project: "my-gcp-project"
+  bigquery_dataset: "sailthru_raw"
+
+  # Tables to sync from Sailthru
+  tables:
+    - "campaigns"
+    - "sends"
+    - "clicks"
+    - "opens"

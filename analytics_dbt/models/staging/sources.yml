@@ -1,0 +1,54 @@
+version: 2
+
+sources:
+  - name: sailthru_raw
+    description: "Raw data from Sailthru email marketing platform via S3"
+    tables:
+      - name: campaigns
+        description: "Sailthru email campaigns"
+      - name: sends
+        description: "Email send events"
+      - name: clicks
+        description: "Email click events"
+      - name: opens
+        description: "Email open events"
+
+  - name: sprout_social_raw
+    description: "Raw social media data from Sprout Social API"
+    tables:
+      - name: facebook_profile
+        description: "Facebook profile-level metrics"
+      - name: facebook_post
+        description: "Facebook post-level metrics"
+      - name: instagram_profile
+        description: "Instagram profile-level metrics"
+      - name: instagram_post
+        description: "Instagram post-level metrics"
+      - name: twitter_profile
+        description: "Twitter profile-level metrics"
+      - name: twitter_post
+        description: "Twitter post-level metrics"
+      - name: youtube_profile
+        description: "YouTube profile-level metrics"
+      - name: youtube_post
+        description: "YouTube post-level metrics"
+
+  - name: wordpress_raw
+    description: "Raw WordPress website data from MySQL"
+    tables:
+      - name: posts
+        description: "WordPress blog posts"
+      - name: users
+        description: "WordPress users"
+      - name: comments
+        description: "Post comments"
+
+  - name: emplifi_raw
+    description: "Raw social media analytics from Emplifi API"
+    tables:
+      - name: profile_123
+        description: "Analytics for profile 123"
+      - name: profile_456
+        description: "Analytics for profile 456"
+      - name: profile_789
+        description: "Analytics for profile 789"
